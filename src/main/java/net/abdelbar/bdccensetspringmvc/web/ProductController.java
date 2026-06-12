@@ -1,9 +1,9 @@
-package net.yassirrijali.bdccensetspringmvc.web;
+package net.abdelbar.bdccensetspringmvc.web;
 
 import jakarta.servlet.http.HttpSession;
 import jakarta.validation.Valid;
-import net.yassirrijali.bdccensetspringmvc.entities.Product;
-import net.yassirrijali.bdccensetspringmvc.repsoitory.ProductRepository;
+import net.abdelbar.bdccensetspringmvc.entities.Product;
+import net.abdelbar.bdccensetspringmvc.repsoitory.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.stereotype.Controller;

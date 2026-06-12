@@ -39,4 +39,4 @@ L'application démarre sur **http://localhost:8094**
 
 ## Package
 
-`net.yassirrijali.bdccensetspringmvc`
+`net.abdelbar.bdccensetspringmvc`

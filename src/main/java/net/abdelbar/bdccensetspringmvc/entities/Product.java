@@ -1,4 +1,4 @@
-package net.yassirrijali.bdccensetspringmvc.entities;
+package net.abdelbar.bdccensetspringmvc.entities;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

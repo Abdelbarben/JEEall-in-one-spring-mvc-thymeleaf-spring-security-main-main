@@ -1,6 +1,6 @@
-package net.yassirrijali.bdccensetspringmvc.repsoitory;
+package net.abdelbar.bdccensetspringmvc.repsoitory;
 
-import net.yassirrijali.bdccensetspringmvc.entities.Product;
+import net.abdelbar.bdccensetspringmvc.entities.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface ProductRepository extends JpaRepository<Product, Long> {

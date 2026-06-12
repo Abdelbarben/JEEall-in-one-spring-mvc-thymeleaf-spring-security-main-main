@@ -1,4 +1,4 @@
-package net.yassirrijali.bdccensetspringmvc.sec;
+package net.abdelbar.bdccensetspringmvc.sec;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
