@@ -1,4 +1,4 @@
-package net.anass.bdccensetspringmvc;
+package net.yassirrijali.bdccensetspringmvc;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

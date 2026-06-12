@@ -1,7 +1,7 @@
-package net.anass.bdccensetspringmvc;
+package net.yassirrijali.bdccensetspringmvc;
 
-import net.anass.bdccensetspringmvc.entities.Product;
-import net.anass.bdccensetspringmvc.repsoitory.ProductRepository;
+import net.yassirrijali.bdccensetspringmvc.entities.Product;
+import net.yassirrijali.bdccensetspringmvc.repsoitory.ProductRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
